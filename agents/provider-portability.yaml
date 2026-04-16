@@ -1,0 +1,41 @@
+portability:
+  skill_name: "paper-citation-format"
+  display_name: "Paper Citation Format"
+  purpose: "Cross-provider portability hints for reusing this skill outside native Codex/OpenAI runtimes."
+  active_runtime_note: "Codex natively consumes agents/openai.yaml. The rest of this file is for external adapters or manual routing."
+  shared_loading_config: "./shared-citation-loading.yaml"
+
+invocation_contract:
+  canonical_pattern: "skill=paper-citation-format target=<journal-slug-or-style> task=<what to do>"
+  examples:
+    - "skill=paper-citation-format target=ieee-tro task=Search for supporting papers and add citations to this robotics paragraph."
+    - "skill=paper-citation-format target=APA 7 task=Convert this bibliography to APA 7 and remove duplicate entries."
+    - "skill=paper-citation-format target=elsevier task=Normalize these references for an Elsevier journal workflow."
+
+core_rules:
+  - "Keep source discovery, claim mapping, and bibliography normalization under one consistent citation policy."
+  - "Do not treat preview images as proof of journal compliance."
+  - "Prefer verified metadata, official landing pages, or article content over guessed or inferred references."
+  - "Use local CSL or template assets when they help formatting fidelity, but do not overstate their scope."
+
+providers:
+  - id: "openai"
+    config_file: "./openai.yaml"
+    native_support: true
+    note: "Primary native skill metadata for Codex/OpenAI, but it should still follow the shared citation loader contract."
+  - id: "anthropic"
+    config_file: "./anthropic.yaml"
+    native_support: false
+    note: "Claude wrappers should read the shared loader config and apply the same citation resolution order."
+  - id: "gemini"
+    config_file: "./gemini.yaml"
+    native_support: false
+    note: "Gemini wrappers should read the shared loader config and apply the same citation resolution order."
+  - id: "openrouter"
+    config_file: "./openrouter.yaml"
+    native_support: false
+    note: "OpenRouter adapters should route different upstream models through the same shared citation loader contract."
+  - id: "local-llm"
+    config_file: "./local-llm.yaml"
+    native_support: false
+    note: "Local gateways should inject the selected citation profile and assets through the same shared loader contract."

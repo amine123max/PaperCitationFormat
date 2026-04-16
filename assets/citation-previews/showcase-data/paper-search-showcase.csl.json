@@ -1,0 +1,377 @@
+[
+  {
+    "id": "attention-is-all-you-need",
+    "type": "paper-conference",
+    "domain": "NLP",
+    "source_label": "NeurIPS",
+    "source_url": "https://proceedings.neurips.cc/paper/7181-attention-is-all-you-need",
+    "title": "Attention Is All You Need",
+    "author": [
+      {"family": "Vaswani", "given": "Ashish"},
+      {"family": "Shazeer", "given": "Noam"},
+      {"family": "Parmar", "given": "Niki"},
+      {"family": "Uszkoreit", "given": "Jakob"},
+      {"family": "Jones", "given": "Llion"},
+      {"family": "Gomez", "given": "Aidan N."},
+      {"family": "Kaiser", "given": "Lukasz"},
+      {"family": "Polosukhin", "given": "Illia"}
+    ],
+    "issued": {"date-parts": [[2017]]},
+    "container-title": "Advances in Neural Information Processing Systems 30",
+    "page": "5998-6008",
+    "URL": "https://proceedings.neurips.cc/paper/7181-attention-is-all-you-need"
+  },
+  {
+    "id": "bert-pretraining",
+    "type": "paper-conference",
+    "domain": "NLP",
+    "source_label": "ACL Anthology",
+    "source_url": "https://aclanthology.org/N19-1423/",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "author": [
+      {"family": "Devlin", "given": "Jacob"},
+      {"family": "Chang", "given": "Ming-Wei"},
+      {"family": "Lee", "given": "Kenton"},
+      {"family": "Toutanova", "given": "Kristina"}
+    ],
+    "issued": {"date-parts": [[2019]]},
+    "container-title": "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)",
+    "event-place": "Minneapolis, Minnesota",
+    "page": "4171-4186",
+    "DOI": "10.18653/v1/N19-1423",
+    "URL": "https://aclanthology.org/N19-1423/"
+  },
+  {
+    "id": "deep-residual-learning",
+    "type": "paper-conference",
+    "domain": "Vision",
+    "source_label": "DOI",
+    "source_url": "https://doi.org/10.1109/CVPR.2016.90",
+    "title": "Deep Residual Learning for Image Recognition",
+    "author": [
+      {"family": "He", "given": "Kaiming"},
+      {"family": "Zhang", "given": "Xiangyu"},
+      {"family": "Ren", "given": "Shaoqing"},
+      {"family": "Sun", "given": "Jian"}
+    ],
+    "issued": {"date-parts": [[2016]]},
+    "container-title": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition",
+    "page": "770-778",
+    "DOI": "10.1109/CVPR.2016.90",
+    "URL": "https://doi.org/10.1109/CVPR.2016.90"
+  },
+  {
+    "id": "u-net",
+    "type": "chapter",
+    "domain": "Biomedical Imaging",
+    "source_label": "DOI",
+    "source_url": "https://doi.org/10.1007/978-3-319-24574-4_28",
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "author": [
+      {"family": "Ronneberger", "given": "Olaf"},
+      {"family": "Fischer", "given": "Philipp"},
+      {"family": "Brox", "given": "Thomas"}
+    ],
+    "issued": {"date-parts": [[2015]]},
+    "container-title": "Medical Image Computing and Computer-Assisted Intervention - MICCAI 2015",
+    "publisher": "Springer",
+    "page": "234-241",
+    "DOI": "10.1007/978-3-319-24574-4_28",
+    "URL": "https://doi.org/10.1007/978-3-319-24574-4_28"
+  },
+  {
+    "id": "alexnet",
+    "type": "paper-conference",
+    "domain": "Vision",
+    "source_label": "NeurIPS",
+    "source_url": "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks",
+    "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+    "author": [
+      {"family": "Krizhevsky", "given": "Alex"},
+      {"family": "Sutskever", "given": "Ilya"},
+      {"family": "Hinton", "given": "Geoffrey E."}
+    ],
+    "issued": {"date-parts": [[2012]]},
+    "container-title": "Advances in Neural Information Processing Systems 25",
+    "page": "1097-1105",
+    "URL": "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks"
+  },
+  {
+    "id": "xgboost",
+    "type": "paper-conference",
+    "domain": "Machine Learning",
+    "source_label": "DOI",
+    "source_url": "https://doi.org/10.1145/2939672.2939785",
+    "title": "XGBoost: A Scalable Tree Boosting System",
+    "author": [
+      {"family": "Chen", "given": "Tianqi"},
+      {"family": "Guestrin", "given": "Carlos"}
+    ],
+    "issued": {"date-parts": [[2016]]},
+    "container-title": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+    "page": "785-794",
+    "DOI": "10.1145/2939672.2939785",
+    "URL": "https://doi.org/10.1145/2939672.2939785"
+  },
+  {
+    "id": "densenet",
+    "type": "paper-conference",
+    "domain": "Vision",
+    "source_label": "DOI",
+    "source_url": "https://doi.org/10.1109/CVPR.2017.243",
+    "title": "Densely Connected Convolutional Networks",
+    "author": [
+      {"family": "Huang", "given": "Gao"},
+      {"family": "Liu", "given": "Zhuang"},
+      {"family": "Van Der Maaten", "given": "Laurens"},
+      {"family": "Weinberger", "given": "Kilian Q."}
+    ],
+    "issued": {"date-parts": [[2017]]},
+    "container-title": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition",
+    "page": "4700-4708",
+    "DOI": "10.1109/CVPR.2017.243",
+    "URL": "https://doi.org/10.1109/CVPR.2017.243"
+  },
+  {
+    "id": "faster-rcnn",
+    "type": "article-journal",
+    "domain": "Vision",
+    "source_label": "DOI",
+    "source_url": "https://doi.org/10.1109/TPAMI.2016.2577031",
+    "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+    "author": [
+      {"family": "Ren", "given": "Shaoqing"},
+      {"family": "He", "given": "Kaiming"},
+      {"family": "Girshick", "given": "Ross"},
+      {"family": "Sun", "given": "Jian"}
+    ],
+    "issued": {"date-parts": [[2017]]},
+    "container-title": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "volume": "39",
+    "issue": "6",
+    "page": "1137-1149",
+    "DOI": "10.1109/TPAMI.2016.2577031",
+    "URL": "https://doi.org/10.1109/TPAMI.2016.2577031"
+  },
+  {
+    "id": "human-level-control",
+    "type": "article-journal",
+    "domain": "Reinforcement Learning",
+    "source_label": "DOI",
+    "source_url": "https://doi.org/10.1038/nature14236",
+    "title": "Human-level Control Through Deep Reinforcement Learning",
+    "author": [
+      {"family": "Mnih", "given": "Volodymyr"},
+      {"family": "Kavukcuoglu", "given": "Koray"},
+      {"family": "Silver", "given": "David"},
+      {"family": "Rusu", "given": "Andrei A."},
+      {"family": "Veness", "given": "Joel"}
+    ],
+    "issued": {"date-parts": [[2015]]},
+    "container-title": "Nature",
+    "volume": "518",
+    "issue": "7540",
+    "page": "529-533",
+    "DOI": "10.1038/nature14236",
+    "URL": "https://doi.org/10.1038/nature14236"
+  },
+  {
+    "id": "long-short-term-memory",
+    "type": "article-journal",
+    "domain": "Sequence Modeling",
+    "source_label": "DOI",
+    "source_url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+    "title": "Long Short-Term Memory",
+    "author": [
+      {"family": "Hochreiter", "given": "Sepp"},
+      {"family": "Schmidhuber", "given": "Jürgen"}
+    ],
+    "issued": {"date-parts": [[1997]]},
+    "container-title": "Neural Computation",
+    "volume": "9",
+    "issue": "8",
+    "page": "1735-1780",
+    "DOI": "10.1162/neco.1997.9.8.1735",
+    "URL": "https://doi.org/10.1162/neco.1997.9.8.1735"
+  },
+  {
+    "id": "going-deeper-with-convolutions",
+    "type": "paper-conference",
+    "domain": "Vision",
+    "source_label": "DOI",
+    "source_url": "https://doi.org/10.1109/CVPR.2015.7298594",
+    "title": "Going Deeper with Convolutions",
+    "author": [
+      {"family": "Szegedy", "given": "Christian"},
+      {"family": "Liu", "given": "Wei"},
+      {"family": "Jia", "given": "Yangqing"},
+      {"family": "Sermanet", "given": "Pierre"},
+      {"family": "Reed", "given": "Scott"},
+      {"family": "Anguelov", "given": "Dragomir"},
+      {"family": "Erhan", "given": "Dumitru"},
+      {"family": "Vanhoucke", "given": "Vincent"},
+      {"family": "Rabinovich", "given": "Andrew"}
+    ],
+    "issued": {"date-parts": [[2015]]},
+    "container-title": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition",
+    "page": "1-9",
+    "DOI": "10.1109/CVPR.2015.7298594",
+    "URL": "https://doi.org/10.1109/CVPR.2015.7298594"
+  },
+  {
+    "id": "mask-rcnn",
+    "type": "article-journal",
+    "domain": "Vision",
+    "source_label": "DOI",
+    "source_url": "https://doi.org/10.1109/TPAMI.2018.2844175",
+    "title": "Mask R-CNN",
+    "author": [
+      {"family": "He", "given": "Kaiming"},
+      {"family": "Gkioxari", "given": "Georgia"},
+      {"family": "Dollár", "given": "Piotr"},
+      {"family": "Girshick", "given": "Ross"}
+    ],
+    "issued": {"date-parts": [[2020]]},
+    "container-title": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "volume": "42",
+    "issue": "2",
+    "page": "386-397",
+    "DOI": "10.1109/TPAMI.2018.2844175",
+    "URL": "https://doi.org/10.1109/TPAMI.2018.2844175"
+  },
+  {
+    "id": "nmt-align-translate",
+    "type": "article",
+    "domain": "NLP",
+    "source_label": "arXiv",
+    "source_url": "https://arxiv.org/abs/1409.0473",
+    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+    "author": [
+      {"family": "Bahdanau", "given": "Dzmitry"},
+      {"family": "Cho", "given": "Kyunghyun"},
+      {"family": "Bengio", "given": "Yoshua"}
+    ],
+    "issued": {"date-parts": [[2014]]},
+    "container-title": "arXiv preprint arXiv:1409.0473",
+    "URL": "https://arxiv.org/abs/1409.0473"
+  },
+  {
+    "id": "gan",
+    "type": "paper-conference",
+    "domain": "Generative Modeling",
+    "source_label": "NeurIPS",
+    "source_url": "https://papers.nips.cc/paper/5423-generative-adversarial-nets",
+    "title": "Generative Adversarial Nets",
+    "author": [
+      {"family": "Goodfellow", "given": "Ian"},
+      {"family": "Pouget-Abadie", "given": "Jean"},
+      {"family": "Mirza", "given": "Mehdi"},
+      {"family": "Xu", "given": "Bing"},
+      {"family": "Warde-Farley", "given": "David"},
+      {"family": "Ozair", "given": "Sherjil"},
+      {"family": "Courville", "given": "Aaron"},
+      {"family": "Bengio", "given": "Yoshua"}
+    ],
+    "issued": {"date-parts": [[2014]]},
+    "container-title": "Advances in Neural Information Processing Systems 27",
+    "page": "2672-2680",
+    "URL": "https://papers.nips.cc/paper/5423-generative-adversarial-nets"
+  },
+  {
+    "id": "vae",
+    "type": "article",
+    "domain": "Generative Modeling",
+    "source_label": "arXiv",
+    "source_url": "https://arxiv.org/abs/1312.6114",
+    "title": "Auto-Encoding Variational Bayes",
+    "author": [
+      {"family": "Kingma", "given": "Diederik P."},
+      {"family": "Welling", "given": "Max"}
+    ],
+    "issued": {"date-parts": [[2013]]},
+    "container-title": "arXiv preprint arXiv:1312.6114",
+    "URL": "https://arxiv.org/abs/1312.6114"
+  },
+  {
+    "id": "adam",
+    "type": "article",
+    "domain": "Optimization",
+    "source_label": "arXiv",
+    "source_url": "https://arxiv.org/abs/1412.6980",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "author": [
+      {"family": "Kingma", "given": "Diederik P."},
+      {"family": "Ba", "given": "Jimmy"}
+    ],
+    "issued": {"date-parts": [[2014]]},
+    "container-title": "arXiv preprint arXiv:1412.6980",
+    "URL": "https://arxiv.org/abs/1412.6980"
+  },
+  {
+    "id": "random-search",
+    "type": "article-journal",
+    "domain": "Optimization",
+    "source_label": "JMLR",
+    "source_url": "https://www.jmlr.org/papers/v13/bergstra12a.html",
+    "title": "Random Search for Hyper-Parameter Optimization",
+    "author": [
+      {"family": "Bergstra", "given": "James"},
+      {"family": "Bengio", "given": "Yoshua"}
+    ],
+    "issued": {"date-parts": [[2012]]},
+    "container-title": "Journal of Machine Learning Research",
+    "volume": "13",
+    "page": "281-305",
+    "URL": "https://www.jmlr.org/papers/v13/bergstra12a.html"
+  },
+  {
+    "id": "vgg",
+    "type": "article",
+    "domain": "Vision",
+    "source_label": "arXiv",
+    "source_url": "https://arxiv.org/abs/1409.1556",
+    "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+    "author": [
+      {"family": "Simonyan", "given": "Karen"},
+      {"family": "Zisserman", "given": "Andrew"}
+    ],
+    "issued": {"date-parts": [[2014]]},
+    "container-title": "arXiv preprint arXiv:1409.1556",
+    "URL": "https://arxiv.org/abs/1409.1556"
+  },
+  {
+    "id": "batch-normalization",
+    "type": "paper-conference",
+    "domain": "Optimization",
+    "source_label": "PMLR",
+    "source_url": "https://proceedings.mlr.press/v37/ioffe15.html",
+    "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+    "author": [
+      {"family": "Ioffe", "given": "Sergey"},
+      {"family": "Szegedy", "given": "Christian"}
+    ],
+    "issued": {"date-parts": [[2015]]},
+    "container-title": "Proceedings of the 32nd International Conference on Machine Learning",
+    "page": "448-456",
+    "URL": "https://proceedings.mlr.press/v37/ioffe15.html"
+  },
+  {
+    "id": "orb-slam2",
+    "type": "article-journal",
+    "domain": "Robotics",
+    "source_label": "DOI",
+    "source_url": "https://doi.org/10.1109/TRO.2017.2705103",
+    "title": "ORB-SLAM2: An Open-Source SLAM System for Monocular, Stereo, and RGB-D Cameras",
+    "author": [
+      {"family": "Mur-Artal", "given": "Raul"},
+      {"family": "Tardós", "given": "Juan D."}
+    ],
+    "issued": {"date-parts": [[2017]]},
+    "container-title": "IEEE Transactions on Robotics",
+    "volume": "33",
+    "issue": "5",
+    "page": "1255-1262",
+    "DOI": "10.1109/TRO.2017.2705103",
+    "URL": "https://doi.org/10.1109/TRO.2017.2705103"
+  }
+]

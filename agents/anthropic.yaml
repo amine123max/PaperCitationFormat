@@ -1,0 +1,20 @@
+provider:
+  id: "anthropic"
+  display_name: "Claude Portability"
+  native_support_in_codex: false
+  shared_loading_config: "./shared-citation-loading.yaml"
+
+prompt_contract:
+  recommended_system_role: "Citation search and formatting specialist."
+  entry_prompt: "Use the Paper Citation Format skill rules, then resolve the selected target through the shared citation-profile loader before editing."
+  trigger_alias: "Paper Citation Format"
+  stable_handle: "paper-citation-format"
+  canonical_pattern: "skill=paper-citation-format target=<journal-slug-or-style> task=<what to do>"
+
+loading_contract:
+  loader_id: "citation-profile-loader-v1"
+  use_shared_resolution_order: true
+
+notes:
+  - "Claude wrappers should inject the selected citation profile, source-discovery rules, and local asset hints by following shared-citation-loading.yaml."
+  - "Prefer explicit uncertainty over guessed metadata when source coverage is incomplete."

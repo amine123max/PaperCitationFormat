@@ -1,0 +1,20 @@
+provider:
+  id: "local-llm"
+  display_name: "Local LLM Portability"
+  native_support_in_codex: false
+  shared_loading_config: "./shared-citation-loading.yaml"
+
+prompt_contract:
+  recommended_system_role: "Local citation assistant with external profile loading."
+  entry_prompt: "Use the Paper Citation Format skill instructions and resolve the selected target through the shared citation-profile loader."
+  trigger_alias: "Paper Citation Format"
+  stable_handle: "paper-citation-format"
+  canonical_pattern: "skill=paper-citation-format target=<journal-slug-or-style> task=<what to do>"
+
+loading_contract:
+  loader_id: "citation-profile-loader-v1"
+  use_shared_resolution_order: true
+
+notes:
+  - "Best used with a local gateway or orchestration layer that can inject selected citation profiles, source-discovery rules, and asset hints by following shared-citation-loading.yaml."
+  - "Local models may need shorter context windows, so load only one concrete journal profile at a time."

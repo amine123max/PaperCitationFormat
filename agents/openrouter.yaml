@@ -1,0 +1,20 @@
+provider:
+  id: "openrouter"
+  display_name: "OpenRouter Portability"
+  native_support_in_codex: false
+  shared_loading_config: "./shared-citation-loading.yaml"
+
+prompt_contract:
+  recommended_system_role: "Portable citation search and formatting wrapper."
+  entry_prompt: "Route this request through the Paper Citation Format skill and resolve the selected target through the shared citation-profile loader."
+  trigger_alias: "Paper Citation Format"
+  stable_handle: "paper-citation-format"
+  canonical_pattern: "skill=paper-citation-format target=<journal-slug-or-style> task=<what to do>"
+
+loading_contract:
+  loader_id: "citation-profile-loader-v1"
+  use_shared_resolution_order: true
+
+notes:
+  - "OpenRouter adapters can map this skill onto different upstream models while preserving one citation-loading contract."
+  - "The adapter should enforce the shared citation resolution order explicitly because Codex-only metadata will not be read automatically."

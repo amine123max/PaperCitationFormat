@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "updated_by": "Codex",
+  "updated_at_note": "Refresh with scripts/download_citation_assets.py",
+  "assets": [
+    {
+      "id": "ieee-csl",
+      "family": "ieee",
+      "category": "csl",
+      "local_path": "assets/official-citation-assets/csl/ieee.csl",
+      "download_url": "https://raw.githubusercontent.com/citation-style-language/styles/master/ieee.csl",
+      "source_label": "Official Citation Style Language styles repository",
+      "source_url": "https://github.com/citation-style-language/styles"
+    },
+    {
+      "id": "apa-csl",
+      "family": "apa",
+      "category": "csl",
+      "local_path": "assets/official-citation-assets/csl/apa.csl",
+      "download_url": "https://raw.githubusercontent.com/citation-style-language/styles/master/apa.csl",
+      "source_label": "Official Citation Style Language styles repository",
+      "source_url": "https://github.com/citation-style-language/styles"
+    },
+    {
+      "id": "chicago-author-date-csl",
+      "family": "chicago",
+      "category": "csl",
+      "local_path": "assets/official-citation-assets/csl/chicago-author-date.csl",
+      "download_url": "https://raw.githubusercontent.com/citation-style-language/styles/master/chicago-author-date.csl",
+      "source_label": "Official Citation Style Language styles repository",
+      "source_url": "https://github.com/citation-style-language/styles"
+    },
+    {
+      "id": "mla-csl",
+      "family": "mla",
+      "category": "csl",
+      "local_path": "assets/official-citation-assets/csl/modern-language-association.csl",
+      "download_url": "https://raw.githubusercontent.com/citation-style-language/styles/master/modern-language-association.csl",
+      "source_label": "Official Citation Style Language styles repository",
+      "source_url": "https://github.com/citation-style-language/styles"
+    },
+    {
+      "id": "gbt-numeric-csl",
+      "family": "gb-t-7714-2015",
+      "category": "csl",
+      "local_path": "assets/official-citation-assets/csl/china-national-standard-gb-t-7714-2015-numeric.csl",
+      "download_url": "https://raw.githubusercontent.com/citation-style-language/styles/master/china-national-standard-gb-t-7714-2015-numeric.csl",
+      "source_label": "Official Citation Style Language styles repository",
+      "source_url": "https://github.com/citation-style-language/styles"
+    },
+    {
+      "id": "gbt-author-date-csl",
+      "family": "gb-t-7714-2015",
+      "category": "csl",
+      "local_path": "assets/official-citation-assets/csl/china-national-standard-gb-t-7714-2015-author-date.csl",
+      "download_url": "https://raw.githubusercontent.com/citation-style-language/styles/master/china-national-standard-gb-t-7714-2015-author-date.csl",
+      "source_label": "Official Citation Style Language styles repository",
+      "source_url": "https://github.com/citation-style-language/styles"
+    },
+    {
+      "id": "ieeetran-package",
+      "family": "ieee",
+      "category": "template-package",
+      "local_path": "assets/official-citation-assets/templates/IEEEtran.zip",
+      "download_url": "https://mirrors.ctan.org/macros/latex/contrib/IEEEtran.zip",
+      "source_label": "CTAN IEEEtran package",
+      "source_url": "https://ctan.org/pkg/ieeetran"
+    },
+    {
+      "id": "elsarticle-package",
+      "family": "elsevier",
+      "category": "template-package",
+      "local_path": "assets/official-citation-assets/templates/elsarticle.zip",
+      "download_url": "https://mirrors.ctan.org/macros/latex/contrib/elsarticle.zip",
+      "source_label": "CTAN elsarticle package",
+      "source_url": "https://ctan.org/pkg/elsarticle"
+    }
+  ]
+}

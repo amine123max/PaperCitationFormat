@@ -1,0 +1,8 @@
+interface:
+  display_name: "Paper Citation Format"
+  short_description: "Search papers and annotate citations"
+  brand_color: "#0F766E"
+  default_prompt: "Use $paper-citation-format to search for supporting papers, inspect article content, and add or convert citations with a reusable multi-AI workflow and the correct journal or style profile."
+
+policy:
+  allow_implicit_invocation: true

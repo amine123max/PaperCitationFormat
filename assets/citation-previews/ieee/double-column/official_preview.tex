@@ -1,0 +1,76 @@
+\documentclass[8pt,twocolumn]{article}
+\usepackage[a4paper,margin=0.35in,columnsep=0.2in]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage{fancyhdr}
+\setmainfont{Times New Roman}
+\setCJKmainfont{SimSun}
+\hypersetup{hidelinks}
+
+\pagestyle{empty}
+\setlength{\parskip}{0.08em}
+\setlength{\parindent}{0pt}
+\raggedright
+\sloppy
+\emergencystretch=1em
+\fontsize{5.2pt}{5.7pt}\selectfont
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textsc{IEEE}}
+\fancyhead[R]{Double-column}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\begin{document}
+\thispagestyle{fancy}
+\vspace*{0.6em}
+\begin{center}
+{\large\bfseries References\par}
+\vspace{0.15em}
+{\normalsize Rendered from local CSL assets with pandoc citeproc and XeLaTeX\par}
+\end{center}
+\vspace{0.25em}
+\hrule
+\vspace{0.45em}
+\noindent [1] A. Vaswani et al., “Attention Is All You Need,” in Advances in Neural Information Processing Systems 30, 2017, pp. 5998–6008. Available: \url{https://proceedings.neurips.cc/paper/7181-attention-is-all-you-need}\par
+
+\noindent [2] J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, “BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,” in Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), 2019, pp. 4171–4186. doi: 10.18653/v1/N19-1423.\par
+
+\noindent [3] K. He, X. Zhang, S. Ren, and J. Sun, “Deep Residual Learning for Image Recognition,” in Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, 2016, pp. 770–778. doi: 10.1109/CVPR.2016.90.\par
+
+\noindent [4] O. Ronneberger, P. Fischer, and T. Brox, “U-Net: Convolutional Networks for Biomedical Image Segmentation,” in Medical Image Computing and Computer-Assisted Intervention - MICCAI 2015, Springer, 2015, pp. 234–241. doi: 10.1007/978-3-319-24574-4\_28.\par
+
+\noindent [5] A. Krizhevsky, I. Sutskever, and G. E. Hinton, “ImageNet Classification with Deep Convolutional Neural Networks,” in Advances in Neural Information Processing Systems 25, 2012, pp. 1097–1105. Available: \url{https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks}\par
+
+\noindent [6] T. Chen and C. Guestrin, “XGBoost: A Scalable Tree Boosting System,” in Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, 2016, pp. 785–794. doi: 10.1145/2939672.2939785.\par
+
+\noindent [7] G. Huang, Z. Liu, L. Van Der Maaten, and K. Q. Weinberger, “Densely Connected Convolutional Networks,” in Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, 2017, pp. 4700–4708. doi: 10.1109/CVPR.2017.243.\par
+
+\noindent [8] S. Ren, K. He, R. Girshick, and J. Sun, “Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks,” IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 39, no. 6, pp. 1137–1149, 2017, doi: 10.1109/TPAMI.2016.2577031.\par
+
+\noindent [9] V. Mnih, K. Kavukcuoglu, D. Silver, A. A. Rusu, and J. Veness, “Human-level Control Through Deep Reinforcement Learning,” Nature, vol. 518, no. 7540, pp. 529–533, 2015, doi: 10.1038/nature14236.\par
+
+\noindent [10] S. Hochreiter and J. Schmidhuber, “Long Short-Term Memory,” Neural Computation, vol. 9, no. 8, pp. 1735–1780, 1997, doi: 10.1162/neco.1997.9.8.1735.\par
+
+\noindent [11] C. Szegedy et al., “Going Deeper with Convolutions,” in Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, 2015, pp. 1–9. doi: 10.1109/CVPR.2015.7298594.\par
+
+\noindent [12] K. He, G. Gkioxari, P. Dollár, and R. Girshick, “Mask R-CNN,” IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 42, no. 2, pp. 386–397, 2020, doi: 10.1109/TPAMI.2018.2844175.\par
+
+\noindent [13] D. Bahdanau, K. Cho, and Y. Bengio, “Neural Machine Translation by Jointly Learning to Align and Translate,” 2014. Available: \url{https://arxiv.org/abs/1409.0473}\par
+
+\noindent [14] I. Goodfellow et al., “Generative Adversarial Nets,” in Advances in Neural Information Processing Systems 27, 2014, pp. 2672–2680. Available: \url{https://papers.nips.cc/paper/5423-generative-adversarial-nets}\par
+
+\noindent [15] D. P. Kingma and M. Welling, “Auto-Encoding Variational Bayes,” 2013. Available: \url{https://arxiv.org/abs/1312.6114}\par
+
+\noindent [16] D. P. Kingma and J. Ba, “Adam: A Method for Stochastic Optimization,” 2014. Available: \url{https://arxiv.org/abs/1412.6980}\par
+
+\noindent [17] J. Bergstra and Y. Bengio, “Random Search for Hyper-Parameter Optimization,” Journal of Machine Learning Research, vol. 13, pp. 281–305, 2012, Available: \url{https://www.jmlr.org/papers/v13/bergstra12a.html}\par
+
+\noindent [18] K. Simonyan and A. Zisserman, “Very Deep Convolutional Networks for Large-Scale Image Recognition,” 2014. Available: \url{https://arxiv.org/abs/1409.1556}\par
+
+\noindent [19] S. Ioffe and C. Szegedy, “Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,” in Proceedings of the 32nd International Conference on Machine Learning, 2015, pp. 448–456. Available: \url{https://proceedings.mlr.press/v37/ioffe15.html}\par
+
+\noindent [20] R. Mur-Artal and J. D. Tardós, “ORB-SLAM2: An Open-Source SLAM System for Monocular, Stereo, and RGB-D Cameras,” IEEE Transactions on Robotics, vol. 33, no. 5, pp. 1255–1262, 2017, doi: 10.1109/TRO.2017.2705103.\par
+\end{document}

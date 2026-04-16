@@ -1,0 +1,20 @@
+provider:
+  id: "gemini"
+  display_name: "Gemini Portability"
+  native_support_in_codex: false
+  shared_loading_config: "./shared-citation-loading.yaml"
+
+prompt_contract:
+  recommended_system_role: "Citation workflow and literature-search specialist."
+  entry_prompt: "Apply the Paper Citation Format skill and resolve the selected target through the shared citation-profile loader before editing."
+  trigger_alias: "Paper Citation Format"
+  stable_handle: "paper-citation-format"
+  canonical_pattern: "skill=paper-citation-format target=<journal-slug-or-style> task=<what to do>"
+
+loading_contract:
+  loader_id: "citation-profile-loader-v1"
+  use_shared_resolution_order: true
+
+notes:
+  - "Gemini-based wrappers should keep the selected citation profile, source-discovery guidance, and local asset hints in the active prompt window."
+  - "Useful when the task mixes text, PDF inspection, and citation verification."

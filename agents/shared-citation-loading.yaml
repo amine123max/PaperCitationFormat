@@ -1,0 +1,46 @@
+shared_loader:
+  id: "citation-profile-loader-v1"
+  display_name: "Shared Citation Profile Loader"
+  purpose: "One provider-neutral citation profile and asset loading contract reused across OpenAI, Claude, Gemini, OpenRouter, and local LLM wrappers."
+
+invocation_contract:
+  stable_handle: "paper-citation-format"
+  required_inputs:
+    - "task"
+    - "target"
+  optional_inputs:
+    - "journal_slug"
+    - "style_name"
+    - "provider_id"
+    - "search_mode"
+    - "use_local_assets"
+  canonical_pattern: "skill=paper-citation-format target=<journal-slug-or-style> task=<what to do>"
+
+resolution_order:
+  - "../references/journals/catalog.md"
+  - "../references/journal-profiles.md"
+  - "../references/journals/<family>/<journal_slug>/profile.md"
+  - "../references/journals/<family>/profile.md"
+  - "../references/citation-styles.md"
+  - "../references/source-discovery.md"
+  - "../references/domain-search-templates.md"
+  - "../references/ai-routing.md"
+  - "../references/multi-ai-prompts.md"
+  - "../assets/official-citation-assets/citation-asset-index.json"
+  - "../assets/official-citation-assets/FAMILY_ASSET_INDEX.md"
+  - "../SKILL.md"
+
+resolution_rules:
+  - "If the target is an exact journal slug and a child journal profile exists, prefer that child profile over the family baseline."
+  - "If the target is a family slug such as ieee or elsevier, load the family baseline profile first."
+  - "If the target is a named style such as APA 7 or GB/T 7714-2015, load citation-styles.md after the selected family or style profile."
+  - "If the task requires source discovery, load source-discovery.md before rewriting citations."
+  - "If the topic is domain-specific, load domain-search-templates.md before constructing search queries."
+  - "If use_local_assets is true, inspect the asset manifest before relying on prose-only style rules."
+  - "Load only one concrete journal profile at a time to keep context small."
+
+output_rules:
+  - "Keep in-text citations and bibliography entries aligned."
+  - "Do not treat search hits as valid citations until article content, abstracts, or trustworthy metadata pages have been checked."
+  - "Do not claim journal-specific compliance from family baselines or style previews alone."
+  - "When local CSL or template assets exist, treat them as formatting aids rather than proof of full submission compliance."
