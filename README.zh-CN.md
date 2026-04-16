@@ -148,26 +148,40 @@ Paper Citation Format 是一套用于主动检索文献、证据映射、参考�
 
 ## 安装方式
 
-将仓库复制到你的 Codex skills 目录或其他AI的skill库，并使用 `paper-citation-format` 作为目录名。
+统一使用 `paper-citation-format` 作为目录名。
+
+### Codex / OpenAI 原生 Skill 路径
+
+1. 将仓库复制到 Codex skills 目录。
+2. 如果没有立即显示，重启 Codex。
 
 - Windows：`C:\Users\<用户名>\.codex\skills\paper-citation-format`
 - macOS/Linux：`~/.codex/skills/paper-citation-format`
 
-如果你需要刷新本地 citation 资产：
+### 其他 AI 的 Skill 库或 Wrapper 运行时
+
+1. 将同一份仓库放入你自己的本地 skill / prompt library。
+2. 让对应的 wrapper 或 gateway 指向仓库根目录。
+3. 读取 `agents/` 下匹配的 provider 配置。
+
+如果你自己维护一套本地多 AI skill 库，可使用类似下面的共享路径：
+
+- Windows：`C:\Users\<用户名>\AI-Skills\paper-citation-format`
+- macOS/Linux：`~/ai-skills/paper-citation-format`
+
+各 provider 的 portability 入口文件：
+
+- Claude wrapper：`agents/anthropic.yaml`
+- Gemini wrapper：`agents/gemini.yaml`
+- OpenRouter adapter：`agents/openrouter.yaml`
+- 本地 LLM gateway：`agents/local-llm.yaml`
+- 共享加载规则：`agents/shared-citation-loading.yaml`
+
+可选维护命令：
 
 ```powershell
 python scripts/download_citation_assets.py
-```
-
-如果你的网络环境会拦截 TLS 证书：
-
-```powershell
 python scripts/download_citation_assets.py --allow-insecure-fallback
-```
-
-如果你需要重新生成 LaTeX 预览图：
-
-```powershell
 python scripts/render_citation_previews.py
 ```
 

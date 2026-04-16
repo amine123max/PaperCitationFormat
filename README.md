@@ -148,26 +148,40 @@ All citation-style previews below are rendered from the same 20-paper showcase b
 
 ## Installation
 
-Copy the repository into your Codex skills directory under the folder name `paper-citation-format`.
+Use the folder name `paper-citation-format`.
+
+### Codex / OpenAI Native Skill Path
+
+1. Copy this repository into your Codex skills directory.
+2. Restart Codex if the skill does not appear immediately.
 
 - Windows: `C:\Users\<username>\.codex\skills\paper-citation-format`
 - macOS/Linux: `~/.codex/skills/paper-citation-format`
 
-If you want to refresh local citation assets:
+### Other AI Skill Libraries Or Wrapper-Based Runtimes
+
+1. Place the same repository in the local skill or prompt-library path used by your wrapper.
+2. Point the wrapper or gateway at the repository root.
+3. Load the matching provider config under `agents/`.
+
+Suggested shared install path if you maintain one local multi-AI skill library:
+
+- Windows: `C:\Users\<username>\AI-Skills\paper-citation-format`
+- macOS/Linux: `~/ai-skills/paper-citation-format`
+
+Provider portability entry points:
+
+- Claude wrappers: `agents/anthropic.yaml`
+- Gemini wrappers: `agents/gemini.yaml`
+- OpenRouter adapters: `agents/openrouter.yaml`
+- Local LLM gateways: `agents/local-llm.yaml`
+- Shared loading contract: `agents/shared-citation-loading.yaml`
+
+Optional maintenance:
 
 ```powershell
 python scripts/download_citation_assets.py
-```
-
-If your environment uses TLS interception:
-
-```powershell
 python scripts/download_citation_assets.py --allow-insecure-fallback
-```
-
-If you want to rebuild the LaTeX preview gallery:
-
-```powershell
 python scripts/render_citation_previews.py
 ```
 
